@@ -453,6 +453,13 @@
           "role_id": "Runtime Agen Otonom dengan VM Sandbox",
           "why_en": "Open-source autonomous agent runtime that provisions a dedicated virtual machine so bots can safely browse, run scripts, and complete multi-step ops independently.",
           "why_id": "Runtime agen otonom open-source yang menyediakan mesin virtual (VM) khusus agar bot bisa menjelajah web, menjalankan skrip, dan menuntaskan tugas operasional secara aman."
+        },
+        {
+          "repo": "alookai/alook",
+          "role_en": "Human + Local Coding Agent Team Workspace",
+          "role_id": "Ruang Kerja Tim Manusia & Agen Coding Lokal",
+          "why_en": "Apache-2.0 collaboration workspace where solo founders and locally running coding agents (Claude Code, Codex, Cursor, OpenCode) share rooms, channels, and persistent identities across desktop and mobile.",
+          "why_id": "Ruang kolaborasi open-source (Apache-2.0) tempat solo founder dan agen coding lokal (Claude Code, Codex, Cursor, OpenCode) berbagi ruang obrolan, kanal, dan identitas persisten di desktop maupun ponsel."
         }
       ]
     },
