@@ -932,6 +932,13 @@
       "desc_id": "Distribusi adalah kunci utama solopreneur. Otomatisasi pembuatan video pendek, video peluncuran produk dengan kode, rekaman layar estetik, hingga kloning suara lokal.",
       "repos": [
         {
+          "repo": "AceDataCloud/Nexior",
+          "role_en": "Self-hosted AI Media Workspace",
+          "role_id": "Ruang Kerja Media AI Self-hosted",
+          "why_en": "Provides an MIT-licensed app for image, video, music, and chat workflows. Uses an Ace Data Cloud API key for generation.",
+          "why_id": "Menyediakan aplikasi berlisensi MIT untuk alur kerja gambar, video, musik, dan obrolan. Pembuatan media menggunakan kunci API Ace Data Cloud."
+        },
+        {
           "repo": "harry0703/MoneyPrinterTurbo",
           "role_en": "Automated Short-Video Generator",
           "role_id": "Generator Video Pendek Otomatis",
